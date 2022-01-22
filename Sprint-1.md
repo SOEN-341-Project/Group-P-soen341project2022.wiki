@@ -16,6 +16,7 @@
 1. _Set up GitHub Projects Kanban board_
 1. _Created issues and PR templates for ticket creation and editing_
 * Koosha:
+1. _2 users story backlog for sprint 1_
 * Emma:
 1. _Created the Meeting Minutes folder_
 1. _Wrote the meeting minutes for meeting 1_
