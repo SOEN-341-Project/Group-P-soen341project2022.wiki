@@ -28,13 +28,13 @@
 2. _Wrote the meeting minutes for meeting 2_
 
 ## User Stories
-1. Non-registered user can browse items, and add to cart.
-2. Registered user can browse items, add to cart, and checkout.
+1. Customer can browse items, add to cart, and checkout.
+2. User can create an account or log in to an existing account.
 3. Seller can browse items, post items to the application, and manage their virtual storefront.
 4. Admin can manage buyer and seller accounts, and view sales report.
 
 ## Plan for Sprint 2
-1. Assign 
+1. Assign implementation tasks to each team member.
 1. Plan website structure
   - Necessary pages
   - UX design
