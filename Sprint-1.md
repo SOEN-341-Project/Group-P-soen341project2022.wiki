@@ -9,23 +9,23 @@
 
 ## Responsibilities:
 * Adamo:
-1. _Wrote Sprint 1 user stories_
+   1. _Wrote Sprint 1 user stories_
 * Alexandra:
-1. _Created repository and GitHub organization_
-1. _Set up GitHub Projects Kanban board_
-1. _Created issues and PR templates for ticket creation and editing_
+   1. _Created repository and GitHub organization_
+   1. _Set up GitHub Projects Kanban board_
+   1. _Created issues and PR templates for ticket creation and editing_
 * Koosha:
-1. _Wrote 2 user stories for sprint 1_
+   1. _Wrote 2 user stories for sprint 1_
 * Emma:
-1. _Created the Meeting Minutes folder_
-1. _Wrote the meeting minutes for meeting 1_
-* Junsoo:
-1. _Completed the README file_
+   1. _Created the Meeting Minutes folder_
+   1. _Wrote the meeting minutes for meeting 1_
+* Jungsoo:
+   1. _Completed the README file_
 * Oumar:
-1. _Wrote 2 user stories for sprint 1_
+   1. _Wrote 2 user stories for sprint 1_
 * Ricky:
-1. _Wrote the wiki page for sprint 1_
-2. _Wrote the meeting minutes for meeting 2_
+   1. _Wrote the wiki page for sprint 1_
+   2. _Wrote the meeting minutes for meeting 2_
 
 ## User Stories
 1. Customer can browse items, add to cart, and checkout.
@@ -36,8 +36,8 @@
 ## Plan for Sprint 2
 1. Assign implementation tasks to each team member.
 1. Plan website structure
-  - Necessary pages
-  - UX design
+   - Necessary pages
+   - UX design
 2. Decide on technology used for database
 3. Assign specific tasks to teammates using GitHub Issues
 4. Decide theme of website
