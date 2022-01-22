@@ -9,21 +9,35 @@
 
 ## Responsibilities:
 * Adamo:
-1. _Added Sprint 1 Word document_
-1. _Created Sprint 1 cover page_
+1. _Wrote Sprint 1 user stories_
 * Alexandra:
 1. _Created repository and GitHub organization_
 1. _Set up GitHub Projects Kanban board_
 1. _Created issues and PR templates for ticket creation and editing_
 * Koosha:
-1. _2 users story backlog for sprint 1_
+1. _Wrote 2 user stories for sprint 1_
 * Emma:
 1. _Created the Meeting Minutes folder_
 1. _Wrote the meeting minutes for meeting 1_
 * Junsoo:
 1. _Completed the README file_
 * Oumar:
-1. _2 users story backlog for sprint 1_
+1. _Wrote 2 user stories for sprint 1_
 * Ricky:
 1. _Wrote the wiki page for sprint 1_
+2. _Wrote the meeting minutes for meeting 2_
 
+## User Stories
+1. Non-registered user can browse items, and add to cart.
+2. Registered user can browse items, add to cart, and checkout.
+3. Seller can browse items, post items to the application, and manage their virtual storefront.
+4. Admin can manage buyer and seller accounts, and view sales report.
+
+## Plan for Sprint 2
+1. Assign 
+1. Plan website structure
+  - Necessary pages
+  - UX design
+2. Decide on technology used for database
+3. Assign specific tasks to teammates using GitHub Issues
+4. Decide theme of website
