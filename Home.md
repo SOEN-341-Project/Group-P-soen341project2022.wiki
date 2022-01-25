@@ -1,6 +1,6 @@
 Welcome to the Group-P-soen341project2022 wiki!
 
-### Contributors:
+# Contributors:
 - Emma Amar
 - Oumar Barry
 - Koosha Gholipour
@@ -8,3 +8,10 @@ Welcome to the Group-P-soen341project2022 wiki!
 - Jungsoo Lee
 - Adamo Orsini
 - Alexandra Spyridakos
+
+# Table of Contents
+- [Meeting Minutes](https://github.com/SOEN-341-Project/Group-P-soen341project2022/wiki/Meeting-Minutes)
+- [Sprint 1](https://github.com/SOEN-341-Project/Group-P-soen341project2022/wiki/Sprint-1)
+- [Sprint 2](https://github.com/SOEN-341-Project/Group-P-soen341project2022/wiki/Sprint-2)
+- [Sprint 3](https://github.com/SOEN-341-Project/Group-P-soen341project2022/wiki/Sprint-3)
+- [Sprint 4](https://github.com/SOEN-341-Project/Group-P-soen341project2022/wiki/Sprint-4)
