@@ -1,6 +1,6 @@
 Welcome to the Group-P-soen341project2022 wiki!
 
-# Contributors:
+# Contributors
 - Emma Amar
 - Oumar Barry
 - Koosha Gholipour
