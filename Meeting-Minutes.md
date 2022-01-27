@@ -6,7 +6,7 @@ Review on work to date:
 
 Sample PR: automatic issue tracking 
 
-If you're making a PR, put $ and the issue title.
+If you're making a PR, put # and the issue title.
 
 You can link sub issues as well
 
