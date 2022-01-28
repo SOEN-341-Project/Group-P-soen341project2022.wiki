@@ -27,11 +27,11 @@
    1. _Wrote the wiki page for sprint 1_
    2. _Wrote the meeting minutes for meeting 2_
 
-## User Stories (draft)
-1. Customer can browse items, add to cart, and checkout.
-2. User can create an account or log in to an existing account.
-3. Seller can browse items, post items to the application, and manage their virtual storefront.
-4. Admin can manage buyer and seller accounts, and view sales report.
+## User Stories
+1. As a customer, I can browse items, add to cart, and checkout.
+2. As a user, I can create an account or log in to an existing account.
+3. As a seller, I can browse items, post items to the application, and manage their virtual storefront.
+4. As an admin, I can manage buyer and seller accounts, and view sales report.
 
 ## Plan for Sprint 2
 1. Assign implementation tasks to each team member.
