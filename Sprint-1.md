@@ -27,7 +27,7 @@
    1. _Wrote the wiki page for sprint 1_
    2. _Wrote the meeting minutes for meeting 2_
 
-## User Stories
+## User Stories (draft)
 1. Customer can browse items, add to cart, and checkout.
 2. User can create an account or log in to an existing account.
 3. Seller can browse items, post items to the application, and manage their virtual storefront.
