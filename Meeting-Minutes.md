@@ -54,3 +54,22 @@ Review of Sprint 1 Deliverables and organizing the repository
 ### Task for next meeting:
 * Come up with a name for the e-commerce
 * Upload their individual issue on GitHub
+
+# Meeting 3: February 4th, 2022
+**Attendees:**
+* Emma Amar
+* Oumar Barry
+* Koosha Gholipor
+* Jungsoo Lee
+* Adamo Orsini
+* Alexandra Spyridakos
+
+## Topics:
+### Sprint 1 comment review
+Discussed how we need to add more user stories, and connect each one of our issues to specific user stories.
+### Front end discussion
+- Discussed NavBar progress and future improvements
+- Demoed Product filtering
+### Back end discussion
+- Explained what technologies to use
+- Explored what resources, tutorials to use to learn technologies
