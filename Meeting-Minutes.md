@@ -142,3 +142,14 @@ Discussed how we need to add more user stories, and connect each one of our issu
 - Create database 1
 - Create schema for the database 4
 - SideNav for Product filtering 7 + 4 = 11
+
+# Meeting 4: Feb.18th, 2022
+- Pivoted to sellers epic for sprint 2 instead of login epic.
+- Sellers page will have products displayed as in product grid
+- Sellers can add, modify, and delete products from list
+- Addition and modification of products will happen through a sellers form page
+
+### Participants: 
+- Emma Amar
+- Adamo Orsini
+- Alexandra Spyridakos
