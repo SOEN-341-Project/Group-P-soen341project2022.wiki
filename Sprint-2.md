@@ -13,31 +13,31 @@
 ## Routing:
 	- Web page routing (Whoever finishes first)
 ## Browsing:
-	### NavBar:
-	- Search filtering (Adamo)
+### NavBar:
+- Search filtering (Adamo)
+### Product Preview: (Adamo)
+- Turn Product preview into button
+- Remove description
+- Remove Add to Cart and View More buttons
+### Product Full Page: (Alexandra)
+- Show all product info
+- Add to Cart with quantity selector
 
-	### Product Preview: (Adamo)
-	- Turn Product preview into button
-	- Remove description
-	- Remove Add to Cart and View More buttons
-
-	### Product Full Page: (Alexandra)
-	- Show all product info
-	- Add to Cart with quantity selector
 ## Profile:
-	### Form logic:
-	- Button deactivated until required fields empty
-	- Highlight required input fields in red until they are completed
-	
-	### Pages:
-	- Login page (Emma)
-	- Register page (Jungsoo)
-		- Buyer / Seller options -> Change state of form to input different info
-	- Modify profile (Ricky)
-		- Form where user selects what to change
-		- List information in input fields, make it editable
-		- Make email non interactable (dimmed out)
-		- Save button
+### Form logic:
+- Button deactivated until required fields empty
+- Highlight required input fields in red until they are completed
+
+### Pages:
+- Login page (Emma)
+- Register page (Jungsoo)
+- Buyer / Seller options -> Change state of form to input different info
+- Modify profile (Ricky)
+  - Form where user selects what to change
+  - List information in input fields, make it editable
+  - Make email non interactable (dimmed out)
+  - Save button
+
 ## Story points
 - Router 2
 - Login 2
