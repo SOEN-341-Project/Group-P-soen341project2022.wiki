@@ -143,7 +143,7 @@ Discussed how we need to add more user stories, and connect each one of our issu
 - Create schema for the database 4
 - SideNav for Product filtering 7 + 4 = 11
 
-# Meeting 4: Feb.18th, 2022
+# Meeting 5: Feb.18th, 2022
 ### Attendees: 
 - Emma Amar
 - Adamo Orsini
