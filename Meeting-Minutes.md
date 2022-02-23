@@ -154,3 +154,14 @@ Discussed how we need to add more user stories, and connect each one of our issu
 - Sellers page will have products displayed as in product grid
 - Sellers can add, modify, and delete products from list
 - Addition and modification of products will happen through a sellers form page
+
+
+# Discussion (on team Discord server): Feb. 22nd, 2022
+**Identified test suites to be used for sprint 3:**
+Front end:   
+- using jest for JavaScript and React testing
+Back end:
+- using xUnit for SQL testing
+
+_**Testing is to be implemented in sprint 3**_
+
