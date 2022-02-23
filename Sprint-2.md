@@ -11,7 +11,7 @@
 - Ask about Sprint 3 Junit -> we're not using Java...
 # Work breakdown
 ## Routing:
-	- Web page routing (Whoever finishes first)
+- Web page routing (Whoever finishes first)
 ## Browsing:
 ### NavBar:
 - Search filtering (Adamo)
