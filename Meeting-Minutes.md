@@ -165,3 +165,8 @@ Discussed how we need to add more user stories, and connect each one of our issu
 
 _**Testing is to be implemented in sprint 3**_
 
+# Meeting 6: March 5th, 2022
+### Attendees: entire group
+
+### Discussion
+- See sprint 3 wiki (discussed sprint 3 breakdown and missing tasks left to do)
