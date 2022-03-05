@@ -156,7 +156,7 @@ Discussed how we need to add more user stories, and connect each one of our issu
 - Addition and modification of products will happen through a sellers form page
 
 
-# Discussion (on team Discord server): Feb. 22nd, 2022
+# Meeting 6 (Team Discord server chat): Feb. 22nd, 2022
 ## Identified test suites to be used for sprint 3:
 ### Front end:   
 - using jest for JavaScript and React testing
@@ -165,8 +165,15 @@ Discussed how we need to add more user stories, and connect each one of our issu
 
 _**Testing is to be implemented in sprint 3**_
 
-# Meeting 6: March 5th, 2022
-### Attendees: entire group
+# Meeting 7: March 5th, 2022
+**Attendees:**
+* Emma Amar
+* Oumar Barry
+* Koosha Gholipor
+* Jungsoo Lee
+* Adamo Orsini
+* Alexandra Spyridakos
+* Ricky Guan
 
 ### Discussion
 - See sprint 3 wiki (discussed sprint 3 breakdown and missing tasks left to do)
