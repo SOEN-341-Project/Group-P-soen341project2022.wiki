@@ -211,8 +211,8 @@ Test routes are only there for you to test if the api is working properly
       - | Key      | Value                                        |
         | -------- | -------------------------------------------- |
         | `name`   | The name of the item (can be a partial name) |
-        | `seller` | The ID of the seller                         |
-        | `brand`  | The ID of the brand                          |
+        | `sellerId` | The ID of the seller                         |
+        | `brandId`  | The ID of the brand                          |
   - Returns: Items that conform to the specified search parameters
 - #### Route: `/all`
   - Method: GET
