@@ -124,3 +124,25 @@
 - Create database 1
 - Create schema for the database 4
 - SideNav for Product filtering 7 + 4 = 11
+
+# Meeting 5: Feb.18th, 2022
+### Attendees: 
+- Emma Amar
+- Adamo Orsini
+- Alexandra Spyridakos
+
+### Discussion
+- Pivoted to sellers epic for sprint 2 instead of login epic.
+- Sellers page will have products displayed as in product grid
+- Sellers can add, modify, and delete products from list
+- Addition and modification of products will happen through a sellers form page
+
+
+# Meeting 6 (Team Discord server chat): Feb. 22nd, 2022
+## Identified test suites to be used for sprint 3:
+### Front end:   
+- using jest for JavaScript and React testing
+### Back end:
+- using xUnit for SQL testing
+
+_**Testing is to be implemented in sprint 3**_
