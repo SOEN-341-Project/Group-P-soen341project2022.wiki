@@ -1,18 +1,20 @@
-- Complete Login/register and admin user stories for frontend and begin backend linking.
+- Complete Login/register and cart, and frontend and backend linking.
 - Implement tests for completed for all completed pages and set up GitHub Actions instead of Travis CI.
 
 ## Tasks & Assignees:
 * Login popup (Alexandra)
 * Finish cart page (Alexandra)
-* Admin page (Adamo) → admin can only delete sellers, products, or users
 * Cart cookies (Oumar) 
 * Navbar updating → some minor fixes with display of buttons once login and register have been added (Emma)
-* Modify User page ** very similar to register page, will probably be quick to do since we’ve got the background knowledge for it**  (Ricky) 
 * Backend linking for all previously completed FE pages (Koosha/Oumar)
-* Unit tests for existing pages (Ricky/Jung/Emma (support))
-* Admin modify account page (change admin username, *email, *password) (Ricky)
+* Unit tests for existing pages (Jung/Emma (support))
 * Product spotlight on products page (Jung)
-* View order page (Emma)
+
+## Guidelines + Grading Scheme
+new features implemented and added -> cart and login 
+risks, story points, meeting minutes  -> can be found in issues, PRs, and the wiki respectively
+GitHub organization -> comments added to code, reviews on PRs done
+acceptance tests (3) -> for the backend
 
 # Meeting 7: March 5th, 2022
 **Attendees:**
