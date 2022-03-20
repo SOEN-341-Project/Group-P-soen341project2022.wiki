@@ -13,3 +13,16 @@
 * Admin modify account page (change admin username, *email, *password) (Ricky)
 * Product spotlight on products page (Jung)
 * View order page (Emma)
+
+# Meeting 7: March 5th, 2022
+**Attendees:**
+* Emma Amar
+* Oumar Barry
+* Koosha Gholipor
+* Jungsoo Lee
+* Adamo Orsini
+* Alexandra Spyridakos
+* Ricky Guan
+
+### Discussion
+- See sprint 3 wiki (discussed sprint 3 breakdown and missing tasks left to do)
