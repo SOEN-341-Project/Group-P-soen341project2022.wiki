@@ -11,9 +11,12 @@
 * Product spotlight on products page (Jung)
 
 ## Guidelines + Grading Scheme
-new features implemented and added -> cart and login 
+new features implemented and added -> cart and login
+
 risks, story points, meeting minutes  -> can be found in issues, PRs, and the wiki respectively
+
 GitHub organization -> comments added to code, reviews on PRs done
+
 acceptance tests (3) -> for the backend
 
 # Meeting 7: March 5th, 2022
