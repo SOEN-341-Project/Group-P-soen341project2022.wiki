@@ -192,7 +192,7 @@ _**Testing is to be implemented in sprint 3**_
 - Pair programming for cart page, and cart cookies
 - Pair programming for backend frontend linking
 
-# Meeting 8: March 20th, 2022
+# Meeting 9: March 20th, 2022
 **Attendees:**
 * Emma Amar
 * Oumar Barry
