@@ -169,7 +169,7 @@ _**Testing is to be implemented in sprint 3**_
 **Attendees:**
 * Emma Amar
 * Oumar Barry
-* Koosha Gholipor
+* Koosha Gholipour
 * Jungsoo Lee
 * Adamo Orsini
 * Alexandra Spyridakos
@@ -177,3 +177,45 @@ _**Testing is to be implemented in sprint 3**_
 
 ### Discussion
 - See sprint 3 wiki (discussed sprint 3 breakdown and missing tasks left to do)
+
+# Meeting 8: March 11th, 2022
+**Attendees:**
+* Emma Amar
+* Oumar Barry
+* Koosha Gholipour
+* Jungsoo Lee
+* Adamo Orsini
+* Alexandra Spyridakos
+
+### Discussion
+- What's necessary for sprint 3
+- Pair programming for cart page, and cart cookies
+- Pair programming for backend frontend linking
+
+# Meeting 8: March 20th, 2022
+**Attendees:**
+* Emma Amar
+* Oumar Barry
+* Koosha Gholipour
+* Jungsoo Lee
+* Adamo Orsini
+* Alexandra Spyridakos
+
+### Discussion
+- Finalizing acceptance tests
+- Confirming what features have been completed by sprint 3
+   - Products feature fully completed (connected to backend, refreshes as products are modified / added / deleted)
+   - Seller page fully completed (connected to backend, refreshes as products are modified / added / deleted, can add and modify products correctly)
+   - Cart page partially completed (cart created, reflects items, but cookies are not created yet)
+   - Login / signup partially completed (login page created, sign up page created, account cookies not created yet)
+- Noted down what parts of the sprint 3 rubric have / have not been completed
+   - Jungsoo will add risks to closed issues
+   - Jungsoo and Emma writing acceptance tests
+   - Jungsoo writing frontend acceptance test suites
+   - Koosha writing backend acceptance test suites
+   - Everyone will ensure their code is clean, readable, with sufficient comments
+- Looked into issues to be done in sprint 4
+   - Manage profile page with adjusted seller data grid to show orders instead of products
+   - Admin page with current seller data grid
+   - Seller page: Remove seller buttons from current data grid, use cookies to decide which seller is logged in
+   - Decide architecture, create architecture diagram
