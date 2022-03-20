@@ -41,3 +41,5 @@
 2. Decide on technology used for database
 3. Assign specific tasks to teammates using GitHub Issues
 4. Decide theme of website
+
+# Meeting 1: January 15th, 2022
