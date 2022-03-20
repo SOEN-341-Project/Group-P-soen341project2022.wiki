@@ -1,7 +1,7 @@
 - Complete Login/register and cart, and frontend and backend linking.
 - Implement tests for completed for all completed pages and set up GitHub Actions instead of Travis CI.
 
-## Tasks & Assignees:
+# Tasks & Assignees:
 * Login popup (Alexandra)
 * Finish cart page (Alexandra)
 * Cart cookies (Oumar) 
@@ -10,7 +10,7 @@
 * Unit tests for existing pages (Jung/Emma (support))
 * Product spotlight on products page (Jung)
 
-## Guidelines + Grading Scheme
+# Guidelines + Grading Scheme
 new features implemented and added -> cart and login
 
 risks, story points, meeting minutes  -> can be found in issues, PRs, and the wiki respectively
