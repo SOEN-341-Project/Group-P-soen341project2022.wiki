@@ -19,6 +19,10 @@ GitHub organization -> comments added to code, reviews on PRs done
 
 acceptance tests (3) -> for the backend
 
+# Acceptance Test Suites
+**Cart Cookies**
+- [ ] Shopping cart 
+
 # Meeting Minutes
 
 ## Meeting 7: March 5th, 2022
