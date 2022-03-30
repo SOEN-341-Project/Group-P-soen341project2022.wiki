@@ -26,7 +26,7 @@ The plan for Sprint 4 is to finalize our application. This means we will be twea
 * Discussed API request format for profile editing page.
 * Discuss what is left to do in the project
 **TODO:**
-* - block seller from cart
+- block seller from cart
 - fix window popups from pure JS to some html and react (if there's time)
 - complete view orders
 - complete user modify page (in progress - Alexandra )
