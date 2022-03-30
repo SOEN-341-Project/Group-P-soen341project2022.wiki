@@ -16,3 +16,19 @@ The plan for Sprint 4 is to finalize our application. This means we will be twea
    - write the appropriate acceptance tests for new features implemented in this sprint
 - Architecture
    - Create the Build Architecture Diagram
+
+# Meeting Minutes
+## Meeting 10: March 30, 2022
+### Attendees:
+* Adamo Orsini
+* Alexandra Spyridakos
+### Discussion
+* Discussed API request format for profile editing page.
+* Discuss what is left to do in the project
+**TODO:**
+* - block seller from cart
+- fix window popups from pure JS to some html and react (if there's time)
+- complete view orders
+- complete user modify page (in progress - Alexandra )
+- navbar profile pic dropdown needs to be thinned out --> either have seller button in navbar OR manage products in dropdown, not both - Emma
+- fix numbers input for add/modify products - Adamo
