@@ -20,7 +20,7 @@ GitHub organization -> comments added to code, reviews on PRs done
 acceptance tests (3) -> for the backend
 
 # Acceptance Test Suites
-## **Cart Cookies**
+## **[cart-cookies](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/100)**
 - Shopping cart page should list all items added by user.
 
 ## **Admin Page**
