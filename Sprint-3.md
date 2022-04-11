@@ -30,71 +30,23 @@ acceptance tests (3) -> for the backend
 
 ## **[navbar](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/24)**
 
-## **seller-browse-post-manage**
-- Seller can input product information in form.
-- Seller can post form.
-- Seller can edit quantity of item.
+## **[register-functionality](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/6)**
 
-## **user-register**
-- A seller account is created when user selects seller.
-- A customer account is created when user selects customer.
-- User must fill in password field to create an account.
-- User must enter a valid robust password with symbols, special characters, uppercase letters and lowercase letters to create an account.
-- User must fill in email field to create an account.
+## **[login-functionality](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/5)**
 
-## **user-login**
-- Email and password are mandatory fields to be filled in.
-- User should not log in if email is not registered
-- User does not log in if password associated to email is incorrect.
-- User logs in if email and password associated to email are correct.
+## **[my-cart-page](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/61)**
 
-## **my-cart-page**
-- Subtotal should equal the total price of all item prices multiplied by their quantities in the cart
-- Total should equal subtotal plus both taxes
-- All item names and their quantities in the cart item display should match the side bar item breakdown
-- Alert should display when place order is clicked
-- Customer should be notified when cart has been emptied
-- Customer should be rerouted to home when they remove all cart items
+## **[product-view-more-page](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/48)**
 
-## **product-view-more-page**
-- Customer can select quantity of item by clicking on "+" or "-" buttons
-- Product picture should be displayed.
-- Product description should be displayed.
-- Product price should be displayed.
-- Add to cart button should add item and its quantity to shopping cart
+## **[add-website-branding](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/46)**
 
-## **add-website-branding**
-- Logo appears on all website pages.
-- Website title is correct on all website pages.
+## **[search-products](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/42)**
 
-## **search-products**
-- User should be able to type in text field search bar.
-- No product should appear in grid if user inputs nonexistent product name in text field.
-- Products associed to text in text field by their product name appears on grid.
+## **[replace-product-buttons-with-clickable-product-preview](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/39)**
 
-## **replace-product-buttons-with-clickable-product-preview**
-- Product items should be previewed to users.
-- Product item previews should be clickable.
-- Clicking on product item routes user to product "view more" page.
+## **[routing-links](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/35)**
 
-## **picture-uploads-for-products**
-- Button should be avaiable to seller to upload pictures of product.
-
-## **routing-links**
-- Clicking on "new user" should route user to register page.
-- Once registered, user should be routed to home page.
-- Once logged in, user should be routed to home page.
-- Once profile has been modified, user should be routed to home page.
-- Clicking on home profile link should route user to "modify profile" page.
-- Clicking on the preview of a product on the home page should route user to the product's "view more" page.
-
-## **sidenav-filter-appearance**
-- Slider to filter items should be displayed.
-- User should be able to slide slider to filter ieams by price.
-- Dropdown menus for brands should be displayed.
-- Dropdown menus for sellers should be displayed.
-- Selecting brands from dropdown menu should filter the products to show brands' products only.
-- Selecting sellers from dropdown menu should filter the products to show sellers' products only.
+## **[sidenav-filter-appearance](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/31)**
 
 
 # Meeting Minutes
