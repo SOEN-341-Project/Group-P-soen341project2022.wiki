@@ -20,9 +20,55 @@ GitHub organization -> comments added to code, reviews on PRs done
 acceptance tests (3) -> for the backend
 
 # Acceptance Test Suites
+**[add-promoted-toggle-to-product-form](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/163)**
+
+**[slideshow-for-products](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/153)**
+
+**[cart-item-quantity-consistency](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/144)**
+
+**[view-orders-page](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/136)**
+
+**[find-orders-by-user](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/129)**
+
+**[add-updatedAt-for-orders](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/127)**
+
+**[seller-page-specific-seller-products](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/117)**
+
+**[refresh-cart-cookie](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/115)**
+
+**[modify-user-page](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/107)**
+
+**[user-cookies](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/106)**
+
+**[link-backend-to-frontend](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/96)**
+
+**[order-routes](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/84)**
+
+**[item-routes](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/83)**
+
+**[brand-routes](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/82)**
+
+**[user-routes](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/81)**
+
+**[seller-products](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/59)**
+
+**[sellers-product-form](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/57)**
+
+**[add-website-branding](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/46)**
+
+**[linking-sidenav-filters-to-product-display](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/30)**
+
+**[create-database](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/27)**
+
+**[stack-product-buttons](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/23)**
+
+**[sidenav-for-product-filtering](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/15)**
+
 **[cart-cookies](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/100)**
 
 **[admin-page](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/88)**
+
+**[create-item-grid](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/12)**
 
 **[link-auth-to-frontend](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/114)**
 
