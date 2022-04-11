@@ -21,29 +21,14 @@ acceptance tests (3) -> for the backend
 
 # Acceptance Test Suites
 ## **[cart-cookies](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/100)**
-- Shopping cart page should list all items added by user.
 
-## **Admin Page**
-- On Admin page, a table of products and a table of managing accounts appear.
-- Products on table of products should be deletable.
-- Products on table of products should be modifiable.
-- Seller accounts on table of accounts must be editable.
-- Seller accounts on table of accounts must be deletable.
-- Customer accounts on table of accounts must be editable.
-- Customer accounts on table of accounts must be deletable.
+## **[admin-page](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/88)**
 
-## **Backend Authentication**
-- User cannot access the backend.
-- User cannot access to env files.
+## **[link-auth-to-frontend](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/114)**
 
-## **Default mui theme**
-- In all pages of the website, website must keep a consistent theme.
+## **[change-default-mui-theme](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/43)**
 
-## **Navbar**
-- Clicking on menu routes user to main page.
-- Clicking on cart routes user to shopping cart page.
-- Clicking on sign in routes user to sign in page.
-- Clicking on register routes user to register page.
+## **[navbar](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/24)**
 
 ## **seller-browse-post-manage**
 - Seller can input product information in form.
