@@ -20,33 +20,33 @@ GitHub organization -> comments added to code, reviews on PRs done
 acceptance tests (3) -> for the backend
 
 # Acceptance Test Suites
-## **[cart-cookies](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/100)**
+**[cart-cookies](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/100)**
 
-## **[admin-page](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/88)**
+**[admin-page](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/88)**
 
-## **[link-auth-to-frontend](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/114)**
+**[link-auth-to-frontend](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/114)**
 
-## **[change-default-mui-theme](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/43)**
+**[change-default-mui-theme](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/43)**
 
-## **[navbar](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/24)**
+**[navbar](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/24)**
 
-## **[register-functionality](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/6)**
+**[register-functionality](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/6)**
 
-## **[login-functionality](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/5)**
+**[login-functionality](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/5)**
 
-## **[my-cart-page](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/61)**
+**[my-cart-page](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/61)**
 
-## **[product-view-more-page](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/48)**
+**[product-view-more-page](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/48)**
 
-## **[add-website-branding](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/46)**
+**[add-website-branding](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/46)**
 
-## **[search-products](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/42)**
+**[search-products](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/42)**
 
-## **[replace-product-buttons-with-clickable-product-preview](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/39)**
+**[replace-product-buttons-with-clickable-product-preview](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/39)**
 
-## **[routing-links](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/35)**
+**[routing-links](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/35)**
 
-## **[sidenav-filter-appearance](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/31)**
+**[sidenav-filter-appearance](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/31)**
 
 
 # Meeting Minutes
