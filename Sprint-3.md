@@ -20,10 +20,10 @@ GitHub organization -> comments added to code, reviews on PRs done
 acceptance tests (3) -> for the backend
 
 # Acceptance Test Suites
-**Cart Cookies**
+## **Cart Cookies**
 - Shopping cart page should list all items added by user.
 
-**Admin Page**
+## **Admin Page**
 - On Admin page, a table of products and a table of managing accounts appear.
 - Products on table of products should be deletable.
 - Products on table of products should be modifiable.
@@ -32,38 +32,38 @@ acceptance tests (3) -> for the backend
 - Customer accounts on table of accounts must be editable.
 - Customer accounts on table of accounts must be deletable.
 
-**Backend Authentication**
+## **Backend Authentication**
 - User cannot access the backend.
 - User cannot access to env files.
 
-**Default mui theme**
+## **Default mui theme**
 - In all pages of the website, website must keep a consistent theme.
 
-**Navbar**
+## **Navbar**
 - Clicking on menu routes user to main page.
 - Clicking on cart routes user to shopping cart page.
 - Clicking on sign in routes user to sign in page.
 - Clicking on register routes user to register page.
 
-**seller-browse-post-manage**
+## **seller-browse-post-manage**
 - Seller can input product information in form.
 - Seller can post form.
 - Seller can edit quantity of item.
 
-**user-register**
+## **user-register**
 - A seller account is created when user selects seller.
 - A customer account is created when user selects customer.
 - User must fill in password field to create an account.
 - User must enter a valid robust password with symbols, special characters, uppercase letters and lowercase letters to create an account.
 - User must fill in email field to create an account.
 
-**user-login**
+## **user-login**
 - Email and password are mandatory fields to be filled in.
 - User should not log in if email is not registered
 - User does not log in if password associated to email is incorrect.
 - User logs in if email and password associated to email are correct.
 
-**my-cart-page**
+## **my-cart-page**
 - Subtotal should equal the total price of all item prices multiplied by their quantities in the cart
 - Total should equal subtotal plus both taxes
 - All item names and their quantities in the cart item display should match the side bar item breakdown
@@ -71,31 +71,31 @@ acceptance tests (3) -> for the backend
 - Customer should be notified when cart has been emptied
 - Customer should be rerouted to home when they remove all cart items
 
-**product-view-more-page**
+## **product-view-more-page**
 - Customer can select quantity of item by clicking on "+" or "-" buttons
 - Product picture should be displayed.
 - Product description should be displayed.
 - Product price should be displayed.
 - Add to cart button should add item and its quantity to shopping cart
 
-**add-website-branding**
+## **add-website-branding**
 - Logo appears on all website pages.
 - Website title is correct on all website pages.
 
-**search-products**
+## **search-products**
 - User should be able to type in text field search bar.
 - No product should appear in grid if user inputs nonexistent product name in text field.
 - Products associed to text in text field by their product name appears on grid.
 
-**replace-product-buttons-with-clickable-product-preview**
+## **replace-product-buttons-with-clickable-product-preview**
 - Product items should be previewed to users.
 - Product item previews should be clickable.
 - Clicking on product item routes user to product "view more" page.
 
-**picture-uploads-for-products**
+## **picture-uploads-for-products**
 - Button should be avaiable to seller to upload pictures of product.
 
-**routing-links**
+## **routing-links**
 - Clicking on "new user" should route user to register page.
 - Once registered, user should be routed to home page.
 - Once logged in, user should be routed to home page.
@@ -103,7 +103,7 @@ acceptance tests (3) -> for the backend
 - Clicking on home profile link should route user to "modify profile" page.
 - Clicking on the preview of a product on the home page should route user to the product's "view more" page.
 
-**sidenav-filter-appearance**
+## **sidenav-filter-appearance**
 - Slider to filter items should be displayed.
 - User should be able to slide slider to filter ieams by price.
 - Dropdown menus for brands should be displayed.
