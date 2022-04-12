@@ -22,7 +22,7 @@ acceptance tests (3) -> for the backend
 # Acceptance Test Suites
 **[admin-page](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/88)**
 
-**[admin-view-orders #137  Open Tracked in  #11 Adamo-O opened this issue 8 days ago](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/137)**
+**[admin-view-orders](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/137)**
 
 **[add-promoted-toggle-to-product-form](https://github.com/SOEN-341-Project/Group-P-soen341project2022/issues/163)**
 
