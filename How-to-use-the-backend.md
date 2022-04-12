@@ -131,6 +131,16 @@ Test routes are only there for you to test if the api is working properly
         | `lastname`      | The user's last name               |
         | `sellername`    | The seller's display name          |
   - Returns: Updated User object named `user` and new token named `token`
+- #### Route: `/delete`
+  - Method: DELETE
+  - Requires: 
+    - Authorization: Token, must be admin to have parameters to delete other users, Other users cannot put parameters but if they use this route, they get deleted. **Use with caution**
+  - Optional: 
+    - Parameters:
+      - | Key             | Value                              |
+        | --------------- | ---------------------------------- |
+        | `id`            | The to be deleted user's id        |
+  - Returns: Deleted user. **Warning! If an admin puts no parameters, their user account gets deleted**
 - #### Route: `/all`
   - Method: GET
   - Requires: 
