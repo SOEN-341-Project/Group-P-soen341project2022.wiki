@@ -71,6 +71,27 @@ go through css for convention issues (don't rename mui),
 key files (frontend: cart, grid, productpage backend: (two files tbd))
 describe esLint
 
+## Meeting 12: April 8, 2022
+### Attendees:
+* Adamo Orsini
+* Alexandra Spyridakos
+* Emma Amar
+* Jungsoo Lee
+* Koosha Gholipour
+* Oumar Barry
 
+### Discussion
+* Assigned open issues to different members
+* Worked on slides presentation
+* Created rough draft and worked through the presentation process
+* Worked on architecture diagram and class diagrams as a team
+* Discussed sprint 4 guidelines and ensured we are on track for the final delivery
+* Started working on group report
 
-
+**TODO:**
+* Complete casourel
+* Complete admin page
+* Record demo for presentation
+* Complete presentation slides
+* Practice group presentation
+* Write acceptance tests in all user stories
