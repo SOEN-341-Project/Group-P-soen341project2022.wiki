@@ -17,7 +17,6 @@ The plan for Sprint 4 is to finalize our application. This means we will be twea
 - Architecture
    - Create the Build Architecture Diagram
 
-# Meeting Minutes
 # Meeting 10: March 30, 2022
 ### Attendees:
 * Adamo Orsini
