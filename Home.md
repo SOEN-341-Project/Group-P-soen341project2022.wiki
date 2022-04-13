@@ -7,7 +7,7 @@ Welcome to the Group-P-soen341project2022 wiki!
 - Ricky Guan
 - Jungsoo Lee
 - Adamo Orsini
-- [Alexandra Spyridakos](https://github.com/aspyridakos)
+- Alexandra Spyridakos [@aspyridakos](https://github.com/aspyridakos)
 
 # Table of Contents
 - [Meeting Minutes](https://github.com/SOEN-341-Project/Group-P-soen341project2022/wiki/Meeting-Minutes)
