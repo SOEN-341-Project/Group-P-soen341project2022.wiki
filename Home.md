@@ -1,4 +1,4 @@
-Welcome to the Bobble online shopping site wiki!
+Welcome to the _Bobble_ online shopping site wiki!
 
 # Contributors
 - Emma Amar - [@emma-amar](https://github.com/emma-amar)
