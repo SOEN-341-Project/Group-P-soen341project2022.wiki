@@ -16,4 +16,4 @@ Welcome to the Group-P-soen341project2022 wiki!
 - [Sprint 3](https://github.com/SOEN-341-Project/Group-P-soen341project2022/wiki/Sprint-3)
 - [Sprint 4](https://github.com/SOEN-341-Project/Group-P-soen341project2022/wiki/Sprint-4)
 - Architecture and UML Diagrams
-    - [Model View Controller (MVC) Diagram](https://github.com/SOEN-341-Project/Group-P-soen341project2022.wiki.git)
+    - [Model View Controller (MVC) Diagram](https://github.com/SOEN-341-Project/Group-P-soen341project2022/wiki/Model-View-Controller-(MVC)-Diagram)
