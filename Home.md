@@ -2,8 +2,8 @@ Welcome to the _Bobble_ online shopping site wiki!
 
 # Contributors
 - Emma Amar - [@emma-amar](https://github.com/emma-amar)
-- Oumar Barry -[@oumbarry](https://github.com/oumbarry)
-- Koosha Gholipour -[@KooshaG](https://github.com/KooshaG)
+- Oumar Barry - [@oumbarry](https://github.com/oumbarry)
+- Koosha Gholipour - [@KooshaG](https://github.com/KooshaG)
 - Ricky Guan
 - Jungsoo Lee - [@jungsoolee1](https://github.com/jungsoolee1)
 - Adamo Orsini - [@Adamo-O](https://github.com/Adamo-O)
