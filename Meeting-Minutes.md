@@ -220,7 +220,7 @@ _**Testing is to be implemented in sprint 3**_
    - Seller page: Remove seller buttons from current data grid, use cookies to decide which seller is logged in
    - Decide architecture, create architecture diagram
 
-## Meeting 10: March 30, 2022
+# Meeting 10: March 30, 2022
 ### Attendees:
 * Adamo Orsini
 * Alexandra Spyridakos
@@ -236,7 +236,7 @@ _**Testing is to be implemented in sprint 3**_
 - navbar profile pic dropdown needs to be thinned out --> either have seller button in navbar OR manage products in dropdown, not both - Emma
 - fix numbers input for add/modify products - Adamo
 
-## Meeting 11: April 3, 2022
+# Meeting 11: April 3, 2022
 ### Attendees:
 * Adamo Orsini
 * Alexandra Spyridakos
@@ -273,7 +273,7 @@ go through css for convention issues (don't rename mui),
 key files (frontend: cart, grid, productpage backend: (two files tbd))
 describe esLint
 
-## Meeting 12: April 8, 2022
+# Meeting 12: April 8, 2022
 ### Attendees:
 * Adamo Orsini
 * Alexandra Spyridakos
