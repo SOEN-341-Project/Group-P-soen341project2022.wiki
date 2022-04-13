@@ -2,10 +2,10 @@ Welcome to the Group-P-soen341project2022 wiki!
 
 # Contributors
 - Emma Amar - [@emma-amar](https://github.com/emma-amar)
-- Oumar Barry -[]()
-- Koosha Gholipour -[]()
+- Oumar Barry -[@oumbarry](https://github.com/oumbarry)
+- Koosha Gholipour -[@KooshaG](https://github.com/KooshaG)
 - Ricky Guan
-- Jungsoo Lee - []()
+- Jungsoo Lee - [@jungsoolee1](https://github.com/jungsoolee1)
 - Adamo Orsini - [@Adamo-O](https://github.com/Adamo-O)
 - Alexandra Spyridakos - [@aspyridakos](https://github.com/aspyridakos)
 
