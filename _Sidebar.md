@@ -15,4 +15,4 @@
 ## Frontend
 
 ## Backend
-- []
+- [How to use the backend](https://github.com/SOEN-341-Project/Group-P-soen341project2022/wiki/How-to-use-the-backend)
