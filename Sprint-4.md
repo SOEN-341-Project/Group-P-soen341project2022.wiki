@@ -18,7 +18,7 @@ The plan for Sprint 4 is to finalize our application. This means we will be twea
    - Create the Build Architecture Diagram
 
 # Meeting Minutes
-## Meeting 10: March 30, 2022
+# Meeting 10: March 30, 2022
 ### Attendees:
 * Adamo Orsini
 * Alexandra Spyridakos
@@ -34,7 +34,7 @@ The plan for Sprint 4 is to finalize our application. This means we will be twea
 - navbar profile pic dropdown needs to be thinned out --> either have seller button in navbar OR manage products in dropdown, not both - Emma
 - fix numbers input for add/modify products - Adamo
 
-## Meeting 11: April 3, 2022
+# Meeting 11: April 3, 2022
 ### Attendees:
 * Adamo Orsini
 * Alexandra Spyridakos
@@ -71,7 +71,7 @@ go through css for convention issues (don't rename mui),
 key files (frontend: cart, grid, productpage backend: (two files tbd))
 describe esLint
 
-## Meeting 12: April 8, 2022
+# Meeting 12: April 8, 2022
 ### Attendees:
 * Adamo Orsini
 * Alexandra Spyridakos
