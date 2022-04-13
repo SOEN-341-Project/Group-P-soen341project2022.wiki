@@ -1,4 +1,6 @@
 # Documentation
+
+
 ## Architecture Diagrams
 - [Model View Controller (MVC) Diagram](https://github.com/SOEN-341-Project/Group-P-soen341project2022/wiki/Model-View-Controller-(MVC)-Diagram)
    - [View Diagram](https://github.com/SOEN-341-Project/Group-P-soen341project2022/wiki/View-(UML)-Diagram)
