@@ -4,5 +4,5 @@
 
 ## UML Diagrams
 ### Frontend
-- [Class Diagram](https://github.com/SOEN-341-Project/Group-P-soen341project2022/wiki/Frontend-Class-Diagram)
+- [UML Diagram](https://github.com/SOEN-341-Project/Group-P-soen341project2022/wiki/Frontend-Class-Diagram)
 ### Backend
