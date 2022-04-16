@@ -95,7 +95,7 @@ describe esLint
 * Practice group presentation
 * Write acceptance tests in all user stories
 
-# Meeting 13: April 16, 2022
+# Meeting 13: April 15, 2022
 ### Attendees:
 * Adamo Orsini
 * Alexandra Spyridakos
@@ -114,3 +114,21 @@ describe esLint
 * Select the 5 most important unit tests
 * Select the 5 most important acceptance tests
 * Write the project summary in the group report
+
+# Meeting 14: April 16, 2022
+### Attendees:
+* Adamo Orsini
+* Alexandra Spyridakos
+* Emma Amar
+* Jungsoo Lee
+* Koosha Gholipour
+* Oumar Barry
+
+### Discussion
+* Worked on Unit Testing for the frontend
+* Edited the Group Report
+* Added priority labels
+* Closed Sprint 4
+
+**TODO:**
+* Submit the Group Report!
