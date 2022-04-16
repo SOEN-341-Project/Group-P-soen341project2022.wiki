@@ -297,3 +297,23 @@ describe esLint
 * Complete presentation slides
 * Practice group presentation
 * Write acceptance tests in all user stories
+
+# Meeting 13: April 16, 2022
+### Attendees:
+* Adamo Orsini
+* Alexandra Spyridakos
+* Emma Amar
+* Jungsoo Lee
+* Koosha Gholipour
+* Oumar Barry
+
+### Discussion
+* Worked on the Velocity and Iteration in the group report
+* Worked on the appendix containing the static analysis tools report
+* Discussed and analyzed 10 problems listed in the static analysis tools report
+
+**TODO:**
+* Work on the Testing and Continuous section of the group report
+* Select the 5 most important unit tests
+* Select the 5 most important acceptance tests
+* Write the project summary in the group report
