@@ -298,7 +298,7 @@ describe esLint
 * Practice group presentation
 * Write acceptance tests in all user stories
 
-# Meeting 13: April 16, 2022
+# Meeting 13: April 15, 2022
 ### Attendees:
 * Adamo Orsini
 * Alexandra Spyridakos
